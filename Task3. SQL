@@ -1,0 +1,59 @@
+-- Task 3: Writing Basic SELECT Queries
+-- Objective: Extract data using SELECT, WHERE, ORDER BY, LIMIT
+
+-- 1. Select all columns
+SELECT * FROM employees;
+
+-- 2. Select specific columns (Projection)
+SELECT first_name, last_name, salary 
+FROM employees;
+
+-- 3. Filter using WHERE
+SELECT * 
+FROM employees
+WHERE department = 'IT';
+
+-- 4. Using AND condition
+SELECT first_name, salary
+FROM employees
+WHERE department = 'IT' AND salary > 50000;
+
+-- 5. Using OR condition
+SELECT *
+FROM employees
+WHERE department = 'HR' OR department = 'Finance';
+
+-- 6. Using LIKE
+SELECT *
+FROM employees
+WHERE first_name LIKE 'A%';
+
+-- 7. Using BETWEEN
+SELECT *
+FROM employees
+WHERE salary BETWEEN 40000 AND 80000;
+
+-- 8. Sorting in ascending order (default)
+SELECT *
+FROM employees
+ORDER BY salary;
+
+-- 9. Sorting in descending order
+SELECT *
+FROM employees
+ORDER BY salary DESC;
+
+-- 10. Limiting output rows
+SELECT *
+FROM employees
+ORDER BY salary DESC
+LIMIT 5;
+
+-- 11. Using DISTINCT
+SELECT DISTINCT department
+FROM employees;
+
+-- 12. Using IN
+SELECT *
+FROM employees
+WHERE department IN ('IT', 'HR');
